@@ -123,3 +123,7 @@ The Cytosplore EvoViewer system makes use of the following repositories:
 9. **t-SNE-Analysis**
    - Description: t-SNE and HSNE analysis plugin.
    - Repository Link: [TSNE Analysis Plugin](https://github.com/ManiVaultStudio/t-SNE-Analysis.git)
+     
+10. **EvoViewerSetupPlugin**
+   - Description: t-SNE and HSNE analysis plugin.
+   - Repository Link: [Evo Viewer Setup Plugin](https://github.com/ManiVaultStudio/EvoViewerSetupPlugin.git)
