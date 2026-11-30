@@ -46,7 +46,7 @@ Installer executables for all three Cytosplore viewers are available from the [C
 
 EvoViewer is assembled from separate ManiVault views, a dataset loader, and custom tree and species-metadata data types. The tutorial explains the analysis workflow; the component guides describe how to build and install those pieces and how their data fits together. These resources are useful when setting up a development workspace, preparing compatible input data, or changing one of the linked views.
 
-- [EvoViewer tutorial](https://viewer.cytosplore.org/documentation/evoviewer): guided analysis workflow.
+- [EvoViewer tutorial](https://www.manivault.studio/tutorials/cytosplore-evoviewer): guided analysis workflow.
 - [ManiVault Core](https://github.com/ManiVaultStudio/core#readme): application framework and development setup.
 - [XSCLoaderPlugin](https://github.com/ManiVaultStudio/XSCLoaderPlugin#readme): supported input formats and example data.
 - [XSCGeneDetectPlugin](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin#readme): marker-gene analysis and linked outputs.
