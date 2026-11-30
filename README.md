@@ -33,7 +33,6 @@ EvoViewer combines project-specific components with shared ManiVault components.
 | --- | --- |
 | [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. |
 | [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides scatterplot visualization for point datasets. |
-| [t-SNE-Analysis](https://github.com/ManiVaultStudio/t-SNE-Analysis.git) | Provides t-SNE and HSNE analysis. |
 
 ## Installers
 
