@@ -8,20 +8,27 @@ Cytosplore EvoViewer supports comparative analysis of single-cell transcriptomic
 
 ## Repositories
 
-Cytosplore EvoViewer is built on ManiVault Studio and uses the following repositories:
+EvoViewer combines project-specific components with shared ManiVault components.
+
+### Components developed for Cytosplore EvoViewer
 
 | Repository | Role |
 | --- | --- |
-| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Core application for managing datasets and plugins. |
-| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Scatterplot visualization. |
 | [XSCGeneDetectPlugin](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin.git) | Marker-gene identification and gene table view. |
 | [XSCPhyTVuPlugin](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin.git) | Phylogenetic tree view. |
 | [XSCClusterRankPlugin](https://github.com/ManiVaultStudio/XSCClusterRankPlugin.git) | Cluster hierarchy view and dataset subsampling. |
 | [XSCLoaderPlugin](https://github.com/ManiVaultStudio/XSCLoaderPlugin.git) | Loader for EvoViewer tree and metadata datasets. |
-| [XSCTreeMetaData](https://github.com/ManiVaultStudio/XSCTreeMetaData.git) | EvoViewer tree metadata dataset. |
 | [XSCTreeData](https://github.com/ManiVaultStudio/XSCTreeData.git) | EvoViewer tree data structure. |
-| [t-SNE-Analysis](https://github.com/ManiVaultStudio/t-SNE-Analysis.git) | t-SNE and HSNE analysis. |
-| [EvoViewerSetupPlugin](https://github.com/ManiVaultStudio/EvoViewerSetupPlugin.git) | EvoViewer setup workflows. |
+| [XSCTreeMetaData](https://github.com/ManiVaultStudio/XSCTreeMetaData.git) | EvoViewer species-trait metadata data structure. |
+| [EvoViewerSetupPlugin](https://github.com/ManiVaultStudio/EvoViewerSetupPlugin.git) | Sets up the EvoViewer workspace and workflow. |
+
+### Reused ManiVault components
+
+| Repository | Role |
+| --- | --- |
+| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. |
+| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides scatterplot visualization for point datasets. |
+| [t-SNE-Analysis](https://github.com/ManiVaultStudio/t-SNE-Analysis.git) | Provides t-SNE and HSNE analysis. |
 
 ## Installers
 
