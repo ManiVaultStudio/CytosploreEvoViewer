@@ -41,7 +41,7 @@ Installer executable is available from the [Cytosplore Viewer website](https://v
 
 ## Publications
 
-![Cytosplore EvoViewer publication](https://github.com/user-attachments/assets/64dd05a5-1949-4ad5-b0ce-bbc593ef1791)
+<img width="1920" height="1122" alt="image" src="https://github.com/user-attachments/assets/64dd05a5-1949-4ad5-b0ce-bbc593ef1791" />
 
 **April 2025 · IEEE PacificVis · Full Paper**
 
