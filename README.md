@@ -1,129 +1,49 @@
-# <img src="https://viewer.cytosplore.org/assets/images/cytosplore-viewer.png" width="30" height="30"> Cytosplore EvoViewer
+# Cytosplore EvoViewer
 
-The Cytosplore EvoViewer system offers valuable insights into genetic variations and evolutionary dynamics, helping to understand the diversity and the unity within diversity across species and their evolutionary development.
-![pub3](https://github.com/user-attachments/assets/dd3c20d5-dfca-49bf-b84e-aba687e74527)
+![Cytosplore EvoViewer](https://github.com/user-attachments/assets/dd3c20d5-dfca-49bf-b84e-aba687e74527)
 
-## ⬇️ Installers
+## Overview
 
-Installer executables are available for download on the [Cytosplore Viewer website](https://viewer.cytosplore.org/). 
+Cytosplore EvoViewer supports comparative analysis of single-cell transcriptomics across species, helping researchers explore marker-gene patterns and relate them to evolutionary context.
 
-## 📄 Publication
+## Repositories
 
-![PubCover](https://github.com/user-attachments/assets/64dd05a5-1949-4ad5-b0ce-bbc593ef1791)
+Cytosplore EvoViewer is built on ManiVault Studio and uses the following repositories:
 
+| Repository | Role |
+| --- | --- |
+| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Core application for managing datasets and plugins. |
+| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Scatterplot visualization. |
+| [XSCGeneDetectPlugin](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin.git) | Marker-gene identification and gene table view. |
+| [XSCPhyTVuPlugin](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin.git) | Phylogenetic tree view. |
+| [XSCClusterRankPlugin](https://github.com/ManiVaultStudio/XSCClusterRankPlugin.git) | Cluster hierarchy view and dataset subsampling. |
+| [XSCLoaderPlugin](https://github.com/ManiVaultStudio/XSCLoaderPlugin.git) | Loader for EvoViewer tree and metadata datasets. |
+| [XSCTreeMetaData](https://github.com/ManiVaultStudio/XSCTreeMetaData.git) | EvoViewer tree metadata dataset. |
+| [XSCTreeData](https://github.com/ManiVaultStudio/XSCTreeData.git) | EvoViewer tree data structure. |
+| [t-SNE-Analysis](https://github.com/ManiVaultStudio/t-SNE-Analysis.git) | t-SNE and HSNE analysis. |
+| [EvoViewerSetupPlugin](https://github.com/ManiVaultStudio/EvoViewerSetupPlugin.git) | EvoViewer setup workflows. |
 
-### 📖 Cite
+## Installers
 
-If you use Cytosplore EvoViewer in your research, please cite our work. Here is the BibTeX entry for the publication:
+Installer executables for all three Cytosplore viewers are available from the [Cytosplore Viewer website](https://viewer.cytosplore.org/).
 
-```bibtex
-@inproceedings{ CytosploreEvoViewer2025,
-    author = { Soumyadeep Basu and Morgan Wirthlin and Jeroen Eggermont and Thomas Kroes and Boudewijn Lelieveldt and Ed Lein and Trygve Bakken and Thomas H{\"o}llt },
-    title = { Cytosplore EvoViewer: Visual Analytics of Conserved Evolutionary Patterns in multi-species single-cell sequencing data },
-    booktitle = { Proceedings of the IEEE Pacific Visualization Conference },
-    pages = { 149-159 },
-    year = { 2025 },
-    doi = { 10.1109/PacificVis64226.2025.00021 },
-}
-```
-<!--### ✍️ Authors
-<table style="width: 100%; text-align: center; border-spacing: 10px;">
-  <tr>
-    <td style="vertical-align: top; width: 100px;">
-      <a href="https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/computer-graphics-and-visualization/people/soumyadeep-basu" style="font-size: 9px; text-decoration: none;">
-        <img src="https://github.com/user-attachments/assets/f5e466a2-f5b3-4734-8084-e1dc73c69167" alt="SB" width="80" height="80" style="border-radius: 50%; object-fit: cover;">
-        <br><strong style="font-size: 14px;">Soumyadeep Basu&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong>
-      </a>
-    </td>
-    <td style="vertical-align: top; width: 100px;">
-      <a href="https://alleninstitute.org/person/morgan-wirthlin/" style="font-size: 9px; text-decoration: none;">
-        <img src="https://github.com/user-attachments/assets/b1ad94b9-e078-458a-be69-ee2221e764d9" alt="MW" width="80" height="80" style="border-radius: 50%; object-fit: cover;">
-        <br><strong style="font-size: 14px;">Morgan Wirthlin&nbsp;&nbsp;</strong>
-      </a>
-    </td>
-    <td style="vertical-align: top; width: 100px;">
-      <a href="https://www.linkedin.com/in/jeroen-eggermont-0031356/" style="font-size: 9px; text-decoration: none;">
-        <img src="https://github.com/user-attachments/assets/5795ad7e-1873-4e64-b06a-925e6c536907" alt="JE" width="80" height="80" style="border-radius: 50%; object-fit: cover;">
-        <br><strong style="font-size: 14px;">Jeroen Eggermont&nbsp;</strong>
-      </a>
-    </td>
-    <td style="vertical-align: top; width: 100px;">
-      <a href="https://www.linkedin.com/in/thomas-kroes-26b86828/?originalSubdomain=nl" style="font-size: 9px; text-decoration: none;">
-        <img src="https://github.com/user-attachments/assets/5423eb57-de3e-43a8-9774-e56e992040cd" alt="TK" width="80" height="80" style="border-radius: 50%; object-fit: cover;">
-        <br><strong style="font-size: 14px;">Thomas Kroes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong>
-      </a>
-    </td>
-    <td style="vertical-align: top; width: 100px;">
-      <a href="https://www.universiteitleiden.nl/medewerkers/boudewijn-lelieveldt#tab-1" style="font-size: 9px; text-decoration: none;">
-        <img src="https://github.com/user-attachments/assets/18af2a0a-1357-4b70-931d-7589fc159e47" alt="BL" width="80" height="80" style="border-radius: 50%; object-fit: cover;">
-        <br><strong style="font-size: 14px;">Boudewijn Lelieveldt</strong>
-      </a>
-    </td>
-    <td style="vertical-align: top; width: 100px;">
-      <a href="https://alleninstitute.org/person/ed-lein/" style="font-size: 9px; text-decoration: none;">
-        <img src="https://github.com/user-attachments/assets/db401768-a782-4822-a534-5bf2ea4fd7b6" alt="EL" width="80" height="80" style="border-radius: 50%; object-fit: cover;">
-        <br><strong style="font-size: 14px;">Ed Lein&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong>
-      </a>
-    </td>
-    <td style="vertical-align: top; width: 100px;">
-      <a href="https://alleninstitute.org/person/trygve-bakken/#:~:text=Trygve%20Bakken%2C%20M.D.%2C%20Ph.,D.&text=He%20currently%20co%2Dleads%20an,an%20M.D.%2C%20and%20a%20Ph." style="font-size: 9px; text-decoration: none;">
-        <img src="https://github.com/user-attachments/assets/e32538f6-d1b8-4eba-af63-9397020e9a5c" alt="TB" width="80" height="80" style="border-radius: 50%; object-fit: cover;">
-        <br><strong style="font-size: 14px;">Trygve Bakken&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong>
-      </a>
-    </td>
-    <td style="vertical-align: top; width: 100px;">
-      <a href="https://www.thomashollt.com/" style="font-size: 9px; text-decoration: none;">
-        <img src="https://github.com/user-attachments/assets/f7a7259a-2332-4db5-bce4-ee4f2933fc81" alt="TH" width="80" height="80" style="border-radius: 50%; object-fit: cover;">
-        <br><strong style="font-size: 14px;">Thomas Höllt&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong>
-      </a>
-    </td>
-  </tr>
-</table>-->
+## Publications
 
-<!--## 💾 Data -->
+![Cytosplore EvoViewer publication](https://github.com/user-attachments/assets/64dd05a5-1949-4ad5-b0ce-bbc593ef1791)
 
-## ⚙️ Development
+**April 2025 · IEEE PacificVis · Full Paper**
 
-### ManiVault Studio repositories used
+### [Cytosplore EvoViewer: Visual Analytics of Conserved Evolutionary Patterns in multi-species single-cell sequencing data](https://ieeexplore.ieee.org/document/11021027)
 
-The Cytosplore EvoViewer system makes use of the following repositories:
+## Development resources
 
-1. **Core**
-   - Description: Core application manages data sets and plugins.
-   - Repository Link: [ManiVault Core](https://github.com/ManiVaultStudio/core.git)
+EvoViewer is assembled from separate ManiVault views, a dataset loader, and custom tree and species-metadata data types. The tutorial explains the analysis workflow; the component guides describe how to build and install those pieces and how their data fits together. These resources are useful when setting up a development workspace, preparing compatible input data, or changing one of the linked views.
 
-2. **Scatterplot View Plugin**
-   - Description: Plugin for rendering scatter plots.
-   - Repository Link: [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git)
+- [EvoViewer tutorial](https://viewer.cytosplore.org/documentation/evoviewer): guided analysis workflow.
+- [ManiVault Core](https://github.com/ManiVaultStudio/core#readme): application framework and development setup.
+- [XSCLoaderPlugin](https://github.com/ManiVaultStudio/XSCLoaderPlugin#readme): supported input formats and example data.
+- [XSCGeneDetectPlugin](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin#readme): marker-gene analysis and linked outputs.
+- [XSCPhyTVuPlugin](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin#readme): phylogenetic tree visualization and metadata.
+- [XSCClusterRankPlugin](https://github.com/ManiVaultStudio/XSCClusterRankPlugin#readme): gene hierarchy and cluster ranking workflow.
+- [XSCTreeData](https://github.com/ManiVaultStudio/XSCTreeData#readme) and [XSCTreeMetaData](https://github.com/ManiVaultStudio/XSCTreeMetaData#readme): tree and species-metadata data types.
 
-3. **XSCGeneDetectPlugin**
-   - Description: Identify marker genes and display gene table view.
-   - Repository Link: [EvoViewer Gene Detection Plugin](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin.git)
-
-4. **XSCPhyTVuPlugin**
-   - Description: Display phylogenetic tree view.
-   - Repository Link: [EvoViewer Tree View Plugin](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin.git)   
-
-5. **XSCClusterRankPlugin**
-   - Description: Display cluster hierarchy view and perform dataset subsampling.
-   - Repository Link: [EvoViewer Cluster Ranking Plugin](https://github.com/ManiVaultStudio/XSCClusterRankPlugin.git)
-
-6. **XSCLoaderPlugin**
-   - Description: EvoViewer loader to load EvoViewer tree data and metadata datasets.
-   - Repository Link: [EvoViewer Loader Plugin](https://github.com/ManiVaultStudio/XSCLoaderPlugin.git)
-  
-7. **XSCTreeMetaData**
-   - Description: EvoViewer dataset to store metadata data structure.
-   - Repository Link: [EvoViewer Tree MetaData Plugin](https://github.com/ManiVaultStudio/XSCTreeMetaData.git)
-  
-8. **XSCTreeData**
-   - Description: EvoViewer dataset to store tree data structure.
-   - Repository Link: [EvoViewer Tree Data Plugin](https://github.com/ManiVaultStudio/XSCTreeData.git)
-  
-9. **t-SNE-Analysis**
-   - Description: t-SNE and HSNE analysis plugin.
-   - Repository Link: [TSNE Analysis Plugin](https://github.com/ManiVaultStudio/t-SNE-Analysis.git)
-     
-10. **EvoViewerSetupPlugin**
-   - Description: t-SNE and HSNE analysis plugin.
-   - Repository Link: [Evo Viewer Setup Plugin](https://github.com/ManiVaultStudio/EvoViewerSetupPlugin.git)
