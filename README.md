@@ -1,10 +1,15 @@
 # Cytosplore EvoViewer
 
-![Cytosplore EvoViewer](https://github.com/user-attachments/assets/dd3c20d5-dfca-49bf-b84e-aba687e74527)
+<img width="1920" height="1122" alt="image" src="https://github.com/user-attachments/assets/9916beb0-d28c-4aa5-8404-a1ae9f3ac3f7" />
+
 
 ## Overview
 
 Cytosplore EvoViewer supports comparative analysis of single-cell transcriptomics across species, helping researchers explore marker-gene patterns and relate them to evolutionary context.
+
+<img width="1405" height="928" alt="evoViewer" src="https://github.com/user-attachments/assets/c89c983d-b1e6-47ab-bbfc-6f1f43f3a79b" />
+
+_Phylogeny-based interactive exploration of cell type attributes across twenty-five mammalian species in EvoViewer. The interface enables the identification of cell-type-specific markers and the evaluation of attribute changes across twenty-five mammalian species. Users can explore a specific marker gene, such asRORB (a), within a selected cell-type context, such as L5 IT (b), to observe how marker properties are distributed across different species (c). The module facilitates the comparison of cell abundance and other quantitative attributes (d) by mapping them directly onto the branches of a phylogenetic tree (e). Interactive controls support rapid switching between cell types (f) to perform targeted cell-type-specific analysis across the taxonomy (g)._
 
 ## Repositories
 
@@ -32,7 +37,7 @@ EvoViewer combines project-specific components with shared ManiVault components.
 
 ## Installers
 
-Installer executables for all three Cytosplore viewers are available from the [Cytosplore Viewer website](https://viewer.cytosplore.org/).
+Installer executable is available from the [Cytosplore Viewer website](https://viewer.cytosplore.org/#get).
 
 ## Publications
 
